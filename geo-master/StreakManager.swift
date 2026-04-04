@@ -4,6 +4,7 @@
 //
 
 import Foundation
+import Combine
 
 class StreakManager: ObservableObject {
     @Published var streaks: [Continent: Int] = [:]
